@@ -1,0 +1,9 @@
+{
+  "name": "ap-bizplan-coach",
+  "displayName": "정부지원사업 사업계획서 코치",
+  "version": "0.1.0",
+  "description": "예비창업패키지·초기창업패키지 등 한국 정부지원사업 사업계획서를 본인이 직접 완성하도록 돕는 코치. 공고문 체크리스트, PSST 질문, 초안 다듬기, 심사위원 시점 점검, 사업비 표, 발표평가 예상질문. Korean government startup grant business plan coach.",
+  "author": { "name": "성훈", "email": "hs_psh@naver.com" },
+  "license": "MIT",
+  "keywords": ["사업계획서", "정부지원사업", "예비창업패키지", "초기창업패키지", "창업", "지원금", "korea", "startup", "business plan", "grant"]
+}
